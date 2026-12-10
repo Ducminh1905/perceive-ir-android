@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+__pycache__/
+# repo của tác giả, tải lại bằng git clone
+Perceive-IR/
+# file lớn hoặc sinh ra khi chạy
+*.pth
+*.onnx
+*.safetensors
+work/onnx/
+work/results/
+work/clean/
+work/*.log
+downloads/
+# tài liệu có bản quyền
+*.pdf
