@@ -14,3 +14,8 @@ work/*.log
 downloads/
 # tài liệu có bản quyền
 *.pdf
+# Android build tools and generated output
+tools/
+.gradle/
+**/build/
+android/local.properties

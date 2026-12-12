@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "class_names": "coco80",
+  "description": "Template only: supply real test images and manually verified COCO80 labels. Repeat with several images per degradation.",
+  "samples": [
+    {"id":"noise_01","degradation":"denoise","image":"images/noise_01.png","labels":"labels/noise_01.txt","source":"CBSD68 test; record noise sigma and random seed"},
+    {"id":"haze_01","degradation":"dehaze","image":"images/haze_01.png","labels":"labels/haze_01.txt","source":"SOTS-Outdoor test"},
+    {"id":"rain_01","degradation":"derain","image":"images/rain_01.png","labels":"labels/rain_01.txt","source":"Rain100L test"},
+    {"id":"blur_01","degradation":"deblur","image":"images/blur_01.png","labels":"labels/blur_01.txt","source":"GoPro test"},
+    {"id":"dark_01","degradation":"lowlight","image":"images/dark_01.png","labels":"labels/dark_01.txt","source":"LOL-v1 test"}
+  ]
+}
